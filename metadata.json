@@ -1,0 +1,6 @@
+{
+  "name": "Not About The Face",
+  "description": "A quiet, poetic multi-stage storytelling page built to say hello without needing to see a face or a list of qualities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
